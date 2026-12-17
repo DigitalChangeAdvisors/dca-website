@@ -1585,6 +1585,22 @@ section {
   margin: 16px auto 0;
 }
 
+
+/* FAQ — mismo componente que /modelo-aria (acordeón), con las variables de esta página */
+.block-faq { padding: 80px 0; background: var(--dca-white); }
+.block-faq .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+.faq { max-width: 880px; margin-top: 28px; }
+.faq__item { border-bottom: 1px solid var(--dca-platinum); }
+.faq__item:first-child { border-top: 1px solid var(--dca-platinum); }
+.faq__q { width: 100%; display: flex; align-items: center; gap: 20px; justify-content: space-between; background: none; border: 0; cursor: pointer; text-align: left; padding: 26px 0; font-family: var(--font-body); font-weight: 600; font-size: 18px; color: var(--dca-carbon); line-height: 1.4; }
+.faq__q:hover { color: var(--dca-teal); }
+.faq__q:focus-visible { outline: 2px solid var(--dca-teal); outline-offset: 4px; border-radius: 8px; }
+.faq__chevron { flex: none; width: 22px; height: 22px; stroke: var(--dca-teal); fill: none; stroke-width: 2; transition: transform 0.35s ease; }
+.faq__item.open .faq__chevron { transform: rotate(90deg); }
+.faq__a { overflow: hidden; height: 0; transition: height 0.35s ease; }
+.faq__a-inner { padding: 0 56px 28px 0; font-size: 16.5px; line-height: 1.65; color: rgba(30,42,56,0.85); }
+@media (max-width: 880px) { .faq__q { font-size: 16.5px; padding: 22px 0; } .faq__a-inner { padding-right: 0; font-size: 15.5px; } }
+@media (prefers-reduced-motion: reduce) { .faq__a, .faq__chevron { transition: none !important; } }
 </style>
 </head>
 
@@ -1624,8 +1640,8 @@ section {
       <p class="hero-eyebrow">AI Return Test</p>
 
       <h1 class="hero-h1">
-        <span class="line">Cuantifica el retorno perdido</span>
-        <span class="line">de tu inversión en IA.</span>
+        <span class="line">Ubica dónde nace la fuga de</span>
+        <span class="line">productividad de tu IA.</span>
       </h1>
 
       <p class="hero-subtitle">
@@ -1633,7 +1649,7 @@ section {
       </p>
 
       <div class="hero-body">
-        <p>Lo que el AI Return Test entrega no es un reporte genérico: es el instrumento de medición con la profundidad que tu próxima reunión de Junta requiere.</p>
+        <p>El AI Return Test es el primer paso: en menos de 30 minutos establece la línea base que muestra dónde nace la fuga de productividad de la IA en tu organización.</p>
       </div>
 
       <div class="hero-anchor-quote">
@@ -2065,6 +2081,24 @@ section {
                 <path d="M2 6L5 9L10 3" stroke="#2e8b76" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </div>
+            <span>Quien firmó o heredó la inversión en IA y debe responder por ella</span>
+          </div>
+
+          <div class="for-whom-item">
+            <div class="for-whom-icon for-whom-icon--yes">
+              <svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2 6L5 9L10 3" stroke="#2e8b76" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span>Tienes una fecha: Junta, asamblea o renovación de licencias</span>
+          </div>
+
+          <div class="for-whom-item">
+            <div class="for-whom-icon for-whom-icon--yes">
+              <svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2 6L5 9L10 3" stroke="#2e8b76" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
             <span>Directivo C-Level con inversión activa en IA que aún no produce retorno documentable ante tu Junta</span>
           </div>
 
@@ -2101,6 +2135,15 @@ section {
       <div class="for-whom-col for-whom-col--no">
         <p class="for-whom-col-label">Para quién no es</p>
         <div class="for-whom-list">
+
+          <div class="for-whom-item">
+            <div class="for-whom-icon for-whom-icon--no">
+              <svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3 3L9 9M9 3L3 9" stroke="#c2593f" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span>Organizaciones donde ni la Junta ni el CFO preguntan todavía por el resultado de la IA</span>
+          </div>
 
           <div class="for-whom-item">
             <div class="for-whom-icon for-whom-icon--no">
@@ -2198,6 +2241,56 @@ section {
 
 
 <!-- ═══════════════════════════════════════════
+     BLOQUE · PREGUNTAS FRECUENTES (antes del CTA principal)
+     ═══════════════════════════════════════════ -->
+<section class="block-faq" id="preguntas">
+  <div class="container">
+    <div class="for-whom-header">
+      <p class="section-label">Preguntas frecuentes</p>
+      <h2>Lo que suele preguntarse antes de empezar</h2>
+    </div>
+    <div class="faq">
+      <div class="faq__item open">
+        <h3 style="margin:0">
+          <button type="button" class="faq__q" aria-expanded="true" aria-controls="art-faq-a1" id="art-faq-q1">
+            «No tenemos presupuesto para esto.»
+            <svg class="faq__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </h3>
+        <div class="faq__a" id="art-faq-a1" role="region" aria-labelledby="art-faq-q1">
+          <div class="faq__a-inner">No te pedimos presupuesto nuevo. El gasto de las empresas en IA casi se duplicó en un año, hasta 3,3% de los ingresos, y más del 80% está fuera del presupuesto de tecnología (BCG, 2026). La línea base muestra dónde está atrapado el retorno de lo que ya pagas.</div>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <h3 style="margin:0">
+          <button type="button" class="faq__q" aria-expanded="false" aria-controls="art-faq-a2" id="art-faq-q2">
+            «Mi proveedor de tecnología ya me acompaña.»
+            <svg class="faq__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </h3>
+        <div class="faq__a" id="art-faq-a2" role="region" aria-labelledby="art-faq-q2">
+          <div class="faq__a-inner">Tu proveedor mide licencias activas y horas ahorradas. El 80% de las personas dice ser más productiva con IA; solo el 37% de las empresas lo ve en su EBIT (McKinsey, 2026). Esa distancia es la que el proveedor no mide. Tampoco te dirá qué licencias sobran.</div>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <h3 style="margin:0">
+          <button type="button" class="faq__q" aria-expanded="false" aria-controls="art-faq-a3" id="art-faq-q3">
+            «Mi Junta todavía no me pide resultados de la IA.»
+            <svg class="faq__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </h3>
+        <div class="faq__a" id="art-faq-a3" role="region" aria-labelledby="art-faq-q3">
+          <div class="faq__a-inner">Entonces tienes tiempo a favor. En América Latina la tecnología ya es la segunda prioridad de supervisión de las juntas, y un tercio dice recibir menos información de la necesaria (EY, 2026). Si tu gasto en IA ya compite con otras prioridades de capital, conviene tener la línea base antes de que llegue la pregunta. Si no, quizá todavía no sea el momento.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
      BLOQUE 10 · CTA PRINCIPAL
      ÚNICO BLOQUE CON FONDO CARBÓN — BOTÓN DORADO
      ═══════════════════════════════════════════ -->
@@ -2233,19 +2326,19 @@ section {
     <div class="footer-connectors-grid">
 
       <div class="footer-connector footer-connector--primary">
-        <p class="footer-connector-sublabel">Novela ReturnAI · $19.97 ebook · $29.97 impreso</p>
-        <h3>¿Prefieres comprender el despliegue del modelo ARIA en el contexto de una empresa primero?</h3>
-        <a href="https://digitalchangeadvisors.com/novela-returnai/" class="btn-outline">Conocer la Novela ReturnAI</a>
+        <h3>¿Ya tienes tu línea base?</h3>
+        <a href="https://agenda.digitalchangeadvisors.com/retorno-ia" class="btn-outline" target="_blank" rel="noopener">Agenda tu sesión de lectura de 30 minutos e invita a tu CFO</a>
       </div>
 
       <div class="footer-connector">
-        <p class="footer-connector-sublabel">AI Return Assessment · $5,000 · Línea base del equipo directivo</p>
+        <p class="footer-connector-sublabel">AI Return Assessment · USD 5.000 · Línea base del equipo directivo</p>
         <h3>¿Necesitas la línea base de tu equipo directivo?</h3>
         <a href="https://digitalchangeadvisors.com/ara/" class="btn-outline">Conocer el AI Return Assessment</a>
       </div>
 
     </div>
-  </div>
+  <p class="footer-connector-sublabel" style="text-align:center;margin-top:20px"><a href="https://digitalchangeadvisors.com/novela-returnai/" style="color:inherit;text-decoration:underline">Novela ReturnAI · $12.99 ebook · $24 impreso · Conocer la novela &rarr;</a></p>
+    </div>
 
   <hr class="footer-divider">
 
@@ -2312,6 +2405,26 @@ section {
     }, { threshold: 0.25 });
 
     items.forEach(function(item) { observer.observe(item); });
+  })();
+</script>
+
+<script>
+  (function () {
+    var REDUCE = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var items = [].slice.call(document.querySelectorAll('.block-faq .faq__item'));
+    function setOpen(item, on) {
+      var panel = item.querySelector('.faq__a'), btn = item.querySelector('.faq__q');
+      item.classList.toggle('open', on); btn.setAttribute('aria-expanded', on ? 'true' : 'false');
+      if (REDUCE) { panel.style.height = on ? 'auto' : '0px'; return; }
+      panel.style.height = panel.scrollHeight + 'px';
+      if (on) { var done = function (e) { if (e.propertyName === 'height') { if (item.classList.contains('open')) panel.style.height = 'auto'; panel.removeEventListener('transitionend', done); } }; panel.addEventListener('transitionend', done); }
+      else { requestAnimationFrame(function () { panel.style.height = '0px'; }); }
+    }
+    items.forEach(function (item) {
+      var btn = item.querySelector('.faq__q'), panel = item.querySelector('.faq__a');
+      panel.style.height = item.classList.contains('open') ? 'auto' : '0px';
+      btn.addEventListener('click', function () { setOpen(item, !item.classList.contains('open')); });
+    });
   })();
 </script>
 
