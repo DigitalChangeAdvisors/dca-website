@@ -150,6 +150,56 @@
 }
 </style>
 
+<style>
+/* ===== La firma — franja de trayectoria + sección (opción B) ===== */
+.firma-strip { background: #fff; border-bottom: 1px solid var(--border); padding: 34px 0 30px; }
+.firma-strip__row { display: flex; align-items: center; justify-content: space-between; gap: 18px 40px; flex-wrap: wrap; }
+.firma-strip__since { margin: 0; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.firma-strip__since b { font-family: var(--display); font-weight: 400; font-size: 30px; color: var(--carbon); letter-spacing: 0.01em; }
+.firma-strip__since span { font-family: var(--body); font-weight: 600; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal-dark); }
+.firma-strip__path { list-style: none; margin: 0; padding: 0; display: flex; gap: 10px 26px; flex-wrap: wrap; font-size: 14px; color: var(--carbon); }
+.firma-strip__path li { display: flex; align-items: baseline; gap: 8px; }
+.firma-strip__path li + li::before { content: "\2192"; color: var(--gold); margin-right: 18px; }
+.firma-strip__path b { font-weight: 600; font-size: 12.5px; color: #5a6472; letter-spacing: 0.04em; }
+
+.logo-wall { list-style: none; margin: 0; padding: 0; display: grid; align-items: center; justify-items: center; }
+.logo-wall li { display: flex; align-items: center; justify-content: center; width: 100%; }
+.logo-wall img { display: block; max-width: 100%; height: auto; filter: grayscale(1); }
+.logo-wall--strip { margin-top: 28px; grid-template-columns: repeat(8, 1fr); gap: 22px 28px; }
+.logo-wall--full { grid-template-columns: repeat(8, 1fr); gap: 38px 28px; }
+.firma-era__logo { height: 72px; display: flex; align-items: center; margin: 4px 0 14px; }
+.firma-era__logo img { display: block; max-width: 100%; height: auto; filter: grayscale(1); }
+.logo-wall:empty { display: none; }
+.firma-logos:not(:has(li)) { display: none; }
+
+.firma-sec { background: #f6faf9; }
+.firma-model { margin-top: 56px; padding: 30px 36px; background: #fff; border-left: 4px solid var(--gold); border-radius: 8px; }
+.firma-model h3 { margin: 0 0 12px; font-family: var(--display); font-weight: 400; font-size: clamp(22px, 2.4vw, 28px); line-height: 1.25; color: var(--carbon); }
+.firma-model p { margin: 0; max-width: 780px; }
+.firma-scale { margin-top: 56px; }
+.firma-scale__intro { font-family: var(--display); font-size: clamp(22px, 2.4vw, 28px); line-height: 1.3; color: var(--carbon); margin: 10px 0 26px; max-width: 820px; }
+.firma-scale__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.firma-scale__item { background: #fff; border-radius: 8px; padding: 26px 28px; border-top: 3px solid var(--teal); }
+.firma-scale__item b { display: block; font-family: var(--display); font-weight: 400; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.1; color: var(--carbon); margin-bottom: 8px; }
+.firma-scale__item span { font-size: 15px; line-height: 1.5; color: var(--carbon); }
+.firma-markets { margin: 22px 0 0; font-size: 14.5px; line-height: 1.7; color: var(--carbon); }
+.firma-markets b { font-weight: 600; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal-dark); margin-right: 10px; }
+.firma-logos { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--border); }
+.firma-logos .label { display: block; margin-bottom: 30px; text-align: center; }
+@media (max-width: 1099px) {
+  .logo-wall--strip, .logo-wall--full { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 560px) {
+  .logo-wall--full { grid-template-columns: repeat(3, 1fr); gap: 30px 18px; }
+  .logo-wall--strip { gap: 22px 18px; }
+}
+@media (max-width: 880px) {
+  .firma-scale__grid { grid-template-columns: 1fr; }
+  .firma-model { padding: 24px 22px; }
+  .firma-strip__row { align-items: flex-start; }
+  .firma-strip__path li + li::before { margin-right: 10px; }
+}
+</style>
 <noscript><style>[data-reveal]{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body class="v4 v5 v6">
@@ -232,6 +282,30 @@
   </div>
 </header>
 
+<!-- ============================ FRANJA DE LA FIRMA — trayectoria + logos ============================ -->
+<section class="firma-strip" data-screen-label="Franja de la firma" aria-label="Trayectoria de la firma">
+  <div class="wrap">
+    <div class="firma-strip__row" data-reveal>
+      <p class="firma-strip__since"><b>Desde 1996</b><span>Treinta años de consultoría de gestión</span></p>
+      <ol class="firma-strip__path" aria-label="Evolución de la firma">
+        <li><b>1996–2012</b> Podium International</li>
+        <li><b>2012–2025</b> Podium Worldwide Group</li>
+        <li><b>2025–hoy</b> Digital Change Advisors</li>
+      </ol>
+    </div>
+    <ul class="logo-wall logo-wall--strip" aria-label="Organizaciones que han sido clientes de la firma">
+      <li><img src="assets/clientes/01-nestle.png" alt="Nestlé" width="120" height="32" loading="lazy" decoding="async"></li>
+      <li><img src="assets/clientes/02-hewlett-packard.png" alt="Hewlett-Packard" width="54" height="54" loading="lazy" decoding="async"></li>
+      <li><img src="assets/clientes/03-liberty-seguros.png" alt="Liberty Seguros" width="106" height="54" loading="lazy" decoding="async"></li>
+      <li><img src="assets/clientes/04-procter-gamble.png" alt="Procter & Gamble" width="117" height="51" loading="lazy" decoding="async"></li>
+      <li><img src="assets/clientes/05-grupo-exito.png" alt="Grupo Éxito" width="93" height="54" loading="lazy" decoding="async"></li>
+      <li><img src="assets/clientes/06-grupo-nutresa.png" alt="Grupo Nutresa" width="41" height="54" loading="lazy" decoding="async"></li>
+      <li><img src="assets/clientes/07-grupo-sura.png" alt="Grupo Sura" width="120" height="47" loading="lazy" decoding="async"></li>
+      <li><img src="assets/clientes/08-grupo-argos.png" alt="Grupo Argos" width="120" height="36" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+</section>
+
 <!-- ============================ BANDA FOTOGRÁFICA ============================ -->
 <section class="fullbleed" data-screen-label="Imagen apertura">
   <div class="fullbleed__frame">
@@ -268,6 +342,91 @@
         <h3>Evidencia de retorno</h3>
         <p>Nuestro modelo de arquitectura de rentabilización construye la línea base, ejecuta la intervención y documenta el retorno con evidencia que resiste el escrutinio de la Junta.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ LA FIRMA ============================ -->
+<section class="section firma-sec" data-screen-label="La firma" id="la-firma">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="label">La firma</span>
+      <h2>Treinta años de consultoría de gestión, sin interrupción.</h2>
+      <p class="chapeau">Fundada en 1996, la firma creció por los resultados que obtuvo en el mercado: se integró con firmas especializadas en verticales de la consultoría de gestión y hoy opera como Digital Change Advisors, LLC, con base en Estados Unidos.</p>
+    </div>
+    <div class="cols3" data-stagger>
+      <div class="card flow-card" data-reveal>
+        <span class="label">1996 – 2012</span>
+        <div class="firma-era__logo"><img src="assets/historia/podium-international.png" alt="Logo de Podium International" width="220" height="56" loading="lazy" decoding="async"></div>
+        <h3>Podium International</h3>
+        <p>El origen de la firma: consultoría de gestión con operación continua desde 1996.</p>
+      </div>
+      <div class="card flow-card" data-reveal>
+        <span class="label">2012 – 2025</span>
+        <div class="firma-era__logo"><img src="assets/historia/pwg.png" alt="Logo de Podium Worldwide Group (PWG)" width="154" height="66" loading="lazy" decoding="async"></div>
+        <h3>Podium Worldwide Group</h3>
+        <p>La integración con firmas especializadas en verticales de la consultoría de gestión.</p>
+      </div>
+      <div class="card flow-card" data-reveal>
+        <span class="label">2025 – hoy</span>
+        <div class="firma-era__logo"><img src="assets/historia/dca.png" alt="Logo de Digital Change Advisors" width="220" height="55" loading="lazy" decoding="async"></div>
+        <h3>Digital Change Advisors</h3>
+        <p>La firma con operación base en Estados Unidos, especializada en la rentabilización de las inversiones en IA.</p>
+      </div>
+    </div>
+
+    <div class="firma-model" data-reveal>
+      <h3>Contratas con la firma. La ejecución la realizan consultores asociados previamente certificados.</h3>
+      <p>Así ha sido en cada proyecto desde 1996: un solo contrato y una sola contraparte responsable de la entrega.</p>
+    </div>
+
+    <div class="firma-scale" data-reveal>
+      <span class="label">Para quién trabajamos</span>
+      <p class="firma-scale__intro">Nuestro trabajo está diseñado para organizaciones que reúnen estas tres condiciones.</p>
+      <div class="firma-scale__grid">
+        <div class="firma-scale__item"><b>Más de 1.000</b><span>empleados.</span></div>
+        <div class="firma-scale__item"><b>Más de US$500.000</b><span>de inversión en IA.</span></div>
+        <div class="firma-scale__item"><b>Múltiples mercados</b><span>de operación en la región hispanoamericana.</span></div>
+      </div>
+      <p class="firma-markets"><b>Mercados donde la firma ha operado</b>Estados Unidos (mercado latino) · México · Costa Rica · Panamá · Colombia · Chile · Perú · Bolivia · Ecuador · Argentina</p>
+    </div>
+
+    <div class="firma-logos" data-reveal>
+      <span class="label">Organizaciones que han sido clientes de la firma</span>
+      <ul class="logo-wall logo-wall--full" aria-label="Clientes de la firma">
+        <li><img src="assets/clientes/09-ing.png" alt="ING" width="120" height="30" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/10-natura.png" alt="Natura" width="72" height="54" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/11-porsche.png" alt="Porsche" width="42" height="54" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/12-kpmg.png" alt="KPMG" width="120" height="47" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/13-naturgy.png" alt="Naturgy" width="120" height="29" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/14-bac.png" alt="BAC" width="120" height="30" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/15-blockchain-chile.png" alt="Blockchain Chile" width="120" height="28" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/16-primerica.png" alt="Primerica" width="120" height="25" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/17-pfizer.png" alt="Pfizer" width="120" height="49" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/18-axa-colpatria.png" alt="AXA Colpatria" width="106" height="54" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/19-argos.png" alt="Argos" width="45" height="54" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/20-epm.png" alt="EPM" width="115" height="52" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/21-isa.png" alt="ISA" width="120" height="47" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/22-isagen.png" alt="Isagen" width="120" height="29" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/23-metro-de-medellin.png" alt="Metro de Medellín" width="33" height="54" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/24-noel.png" alt="Noel" width="54" height="54" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/25-pintuco.png" alt="Pintuco" width="97" height="54" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/26-tcc.png" alt="TCC" width="94" height="54" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/27-tuya.png" alt="Tuya" width="71" height="54" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/28-xm.png" alt="XM" width="120" height="50" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/29-zenu.png" alt="Zenú" width="106" height="54" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/30-proteccion.png" alt="Protección" width="120" height="20" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/31-chec.png" alt="Chec" width="115" height="52" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/32-odinsa.png" alt="Odinsa" width="59" height="54" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/33-sena.png" alt="SENA" width="55" height="54" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/34-tgi.png" alt="TGI" width="120" height="46" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/35-summa.png" alt="SUMMA" width="43" height="54" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/36-auteco.png" alt="Auteco" width="102" height="54" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/37-opperar.png" alt="Opperar" width="84" height="54" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/38-alqueria.png" alt="Alquería" width="120" height="41" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/39-comercial-nutresa.png" alt="Comercial Nutresa" width="120" height="47" loading="lazy" decoding="async"></li>
+        <li><img src="assets/clientes/40-susuerte.png" alt="Susuerte" width="120" height="39" loading="lazy" decoding="async"></li>
+      </ul>
     </div>
   </div>
 </section>
