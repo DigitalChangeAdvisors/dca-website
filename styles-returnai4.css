@@ -20,9 +20,6 @@
 .rai4-scrolly .section-head .chapeau { max-width: 640px; margin-left: auto; margin-right: auto; }
 
 .rai4-bridge { position: relative; max-width: 760px; margin: 24px auto 0; width: 100%; }
-/* `.v4 [data-reveal]` (styles4.css) deja el puente desplazado 32px aun después de revelarse; sin esto el rótulo de abajo se monta sobre «SIN ROI DOCUMENTADO». */
-.v4 .rai4-bridge.in { transform: none; }
-.rai4-bridge + .source-note { max-width: 760px; margin: 20px auto 0; text-align: center; }
 .rai4-scrolly .bridge__legend { display: none; }
 
 /* Beats: aparecen uno a uno sincronizados a la animación y se acumulan en columna */
