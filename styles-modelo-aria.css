@@ -113,9 +113,6 @@
   padding: 6px 13px; border: 1px solid var(--teal-light); border-radius: 100px;
   background: var(--teal-05); white-space: nowrap;
 }
-.comp-tags { align-items: center; }
-.comp-tag--stack { text-align: center; line-height: 1.3; padding: 7px 16px; }
-.comp-tag--stack span { display: block; }
 
 /* ============================================================
    S5 — LOS 14 COMPONENTES (3 tarjetas)
