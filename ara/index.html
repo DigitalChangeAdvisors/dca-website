@@ -24,6 +24,13 @@
     .para-quien-col.no .x-icon { background: var(--dca-terracotta); color: var(--dca-white); }
     /* Párrafo de anclaje: líneas en pirámide invertida (75 · 71 · 59 · 25 caracteres) en escritorio; en móvil fluye normal */
     @media (min-width: 768px) { .anclaje-copy .line { display: block; } }
+    /* Titulares de «Una conversación de 30 minutos…» y «Dos oportunidades…»: mismo tamaño, más cerca del resto de titulares de sección; columna ensanchada para que cada línea de la pirámide quepa en un renglón (solo /ara) */
+    .cta-principal-inner h2,
+    .conectores-header h2 { font-size: clamp(21px, 2.3vw, 30px); line-height: 1.25; }
+    @media (min-width: 1024px) {
+      .cta-principal-inner h2 { margin-left: -70px; margin-right: -70px; }
+      .conectores-header h2 { margin-left: -90px; margin-right: -90px; }
+    }
   </style>
 <script>document.documentElement.classList.add('js-ready')</script>
 </head>
