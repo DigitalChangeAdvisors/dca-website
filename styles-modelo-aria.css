@@ -945,6 +945,8 @@ html { scroll-padding-top: 96px; }
   flex-shrink: 0;
 }
 .ct-badge--gold { background: #a48111; }
+/* Nivel 1 = tono del primer arco del puente (teal #2e8b76 al 55% sobre blanco). Número en carbón para mantener el contraste. */
+.ct-badge--l1 { background: #8cbfb4; color: #1e2a38; }
 .ct-badge--sm { width: 20px; height: 20px; font-size: 9.5px; }
 
 /* Legend */
