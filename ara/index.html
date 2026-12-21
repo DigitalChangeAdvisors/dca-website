@@ -22,6 +22,8 @@
     /* «No es el instrumento correcto si…»: titular e íconos ✕ en terracota de la firma (solo /ara; ara-styles.css lo comparten las landings de arquetipo) */
     .para-quien-col.no .para-quien-col-title { color: var(--dca-terracotta); }
     .para-quien-col.no .x-icon { background: var(--dca-terracotta); color: var(--dca-white); }
+    /* Párrafo de anclaje: líneas en pirámide invertida (75 · 71 · 59 · 25 caracteres) en escritorio; en móvil fluye normal */
+    @media (min-width: 768px) { .anclaje-copy .line { display: block; } }
   </style>
 <script>document.documentElement.classList.add('js-ready')</script>
 </head>
@@ -409,7 +411,7 @@
       </div>
     </div>
 
-    <p class="anclaje-copy">Ejemplo ilustrativo: una organización que invierte US $300.000 al año en IA y no ha medido sus obstáculos organizacionales no sabe qué parte de esa inversión llega al P&amp;L. El AI Return Assessment establece esa línea base.</p>
+    <p class="anclaje-copy"><span class="line">Ejemplo ilustrativo: una organización que invierte US $300.000 al año en IA</span> <span class="line">y no ha medido sus obstáculos organizacionales no sabe qué parte de esa</span> <span class="line">inversión se fuga y no llega al P&amp;L. El AI Return Assessment</span> <span class="line">establece esa línea base.</span></p>
 
     <p class="anclaje__close">US $5,000 es una fracción del costo de pasar un mes más sin arquitectura de rentabilización.</p>
 
