@@ -21,7 +21,8 @@ const navIO = new IntersectionObserver((entries) => {
 linkMap.forEach((_, id) => { const el = document.getElementById(id); if (el) navIO.observe(el); });
 
 // ---------- Diagrama-puente: dibujo + KPI sincronizados con scroll ----------
-const bridge = document.querySelector('.bridge__viz');
+// Solo se activa si el viz trae el trazo animado (#bridgePath); /modelo-aria usa un .bridge__viz estático y antes rompía todo el script aquí.
+const bridge = document.querySelector('.bridge__viz #bridgePath') ? document.querySelector('.bridge__viz') : null;
 let bPath, bTrack, bDot, bKpi, bLen;
 if (bridge) {
   bPath = bridge.querySelector('#bridgePath');
