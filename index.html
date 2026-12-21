@@ -174,6 +174,19 @@
 .firma-logos:not(:has(li)) { display: none; }
 
 .firma-sec { background: #f6faf9; }
+/* CTA de «Validación de campo»: texto a la izquierda, botón de oro sólido centrado en vertical contra todo el bloque de texto */
+.bg-carbon .case__cta { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 48px; row-gap: 10px; align-items: center; }
+.bg-carbon .case__cta > p { max-width: 520px; }
+.bg-carbon .case__cta > p:first-child { grid-column: 1; grid-row: 1; align-self: end; font-family: var(--display); font-size: clamp(20px, 2vw, 24px); line-height: 1.3; color: #fff; }
+.bg-carbon .case__cta > p:last-child { grid-column: 1; grid-row: 2; align-self: start; }
+.bg-carbon .case__cta > .btn { grid-column: 2; grid-row: 1 / span 2; align-self: center; max-width: 380px; white-space: normal; text-align: left; justify-content: space-between; gap: 18px; padding: 18px 28px; background: var(--gold); border-color: var(--gold); color: #000; font-weight: 700; transition: transform 200ms cubic-bezier(0.34, 1.56, 0.64, 1); }
+.bg-carbon .case__cta > .btn:hover { background: var(--gold); border-color: var(--gold); transform: translateY(-2px); }
+@media (max-width: 880px) {
+  .bg-carbon .case__cta { grid-template-columns: 1fr; }
+  .bg-carbon .case__cta > p:first-child, .bg-carbon .case__cta > p:last-child, .bg-carbon .case__cta > .btn { grid-column: 1; grid-row: auto; }
+  .bg-carbon .case__cta > .btn { max-width: none; margin: 10px 0; }
+}
+@media (prefers-reduced-motion: reduce) { .bg-carbon .case__cta > .btn { transition: none; } }
 .firma-model { margin-top: 56px; padding: 30px 36px; background: #fff; border-left: 4px solid var(--gold); border-radius: 8px; }
 .firma-model h3 { margin: 0 0 12px; font-family: var(--display); font-weight: 400; font-size: clamp(22px, 2.4vw, 28px); line-height: 1.25; color: var(--teal); }
 .firma-model p { margin: 0; max-width: 780px; }
