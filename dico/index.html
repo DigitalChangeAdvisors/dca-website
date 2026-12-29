@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>document.documentElement.classList.replace('no-js','js');</script>
+
+<title>DICO — Diseño Inverso de Conducta Objetivo y las cuatro barreras | DCA</title>
+<meta name="description" content="Descripción oficial y abierta del método DICO™ y de sus cuatro barreras, con licencia Creative Commons BY-SA 4.0. Los cuatro pasos y cómo se leen." />
+<link rel="canonical" href="https://digitalchangeadvisors.com/dico/" />
+<meta name="robots" content="index, follow" />
+
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://digitalchangeadvisors.com/dico/" />
+<meta property="og:title" content="DICO — Diseño Inverso de Conducta Objetivo y las cuatro barreras | DCA" />
+<meta property="og:description" content="Descripción oficial y abierta del método DICO™ y de sus cuatro barreras, con licencia Creative Commons BY-SA 4.0. Los cuatro pasos y cómo se leen." />
+<meta property="og:image" content="https://digitalchangeadvisors.com/assets/og-returnai.png" />
+<meta property="og:site_name" content="Digital Change Advisors" />
+
+<link rel="icon" type="image/png" href="../assets/favicon.png" />
+<link rel="apple-touch-icon" href="../assets/favicon.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</noscript>
+
+<link rel="stylesheet" href="../styles.css" />
+<link rel="stylesheet" href="../styles4.css" />
+<link rel="stylesheet" href="../styles5.css" />
+<link rel="stylesheet" href="../styles6.css" />
+
+<style>
+/* ── Página legal — estilos específicos ── */
+.legal-page {
+  background: var(--white);
+}
+
+/* Encabezado compacto */
+.legal-hero {
+  background: var(--carbon);
+  padding: 80px 0 56px;
+  border-bottom: 3px solid var(--gold);
+}
+.legal-hero__inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 5vw, 48px);
+}
+.legal-hero__badge {
+  display: inline-block;
+  font-family: var(--body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+.legal-hero h1 {
+  font-family: var(--display);
+  font-size: clamp(28px, 3.2vw, 44px);
+  font-weight: 400;
+  color: var(--white);
+  line-height: 1.2;
+  margin-bottom: 16px;
+  letter-spacing: -0.02em;
+}
+.legal-hero__meta {
+  font-family: var(--body);
+  font-size: 13px;
+  color: rgba(255,255,255,0.50);
+  font-weight: 400;
+}
+.legal-hero__meta strong {
+  color: rgba(255,255,255,0.75);
+  font-weight: 500;
+}
+
+/* Layout principal */
+.legal-layout {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 64px clamp(20px, 5vw, 48px) 80px;
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 64px;
+  align-items: start;
+}
+@media (max-width: 900px) {
+  .legal-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding-top: 48px;
+  }
+}
+
+/* Tabla de contenidos */
+.legal-toc {
+  position: sticky;
+  top: 100px;
+  background: var(--platinum);
+  border-radius: 8px;
+  padding: 24px 20px;
+  border-left: 3px solid var(--gold);
+}
+.legal-toc__label {
+  font-family: var(--body);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: var(--carbon);
+  opacity: 0.45;
+  margin-bottom: 16px;
+}
+.legal-toc__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.legal-toc__list a {
+  display: block;
+  font-family: var(--body);
+  font-size: 13px;
+  font-weight: 400;
+  color: rgba(30,42,56,0.70);
+  text-decoration: none;
+  padding: 5px 8px;
+  border-radius: 4px;
+  line-height: 1.4;
+  transition: color 180ms ease, background 180ms ease;
+}
+.legal-toc__list a:hover {
+  color: var(--teal);
+  background: rgba(46,139,118,0.06);
+}
+@media (max-width: 900px) {
+  .legal-toc {
+    position: static;
+  }
+}
+
+/* Contenido editorial */
+.legal-body {
+  min-width: 0;
+}
+.legal-section {
+  margin-bottom: 56px;
+  padding-bottom: 56px;
+  border-bottom: 1px solid rgba(30,42,56,0.08);
+}
+.legal-section:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+.legal-section h2 {
+  font-family: var(--display);
+  font-size: clamp(20px, 2vw, 26px);
+  font-weight: 400;
+  color: var(--carbon);
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--platinum);
+  letter-spacing: -0.01em;
+}
+.legal-section h2 .sec-num {
+  font-family: var(--body);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--teal);
+  display: block;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+.legal-section h3 {
+  font-family: var(--body);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--carbon);
+  margin-top: 28px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.legal-section p {
+  font-family: var(--body);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.75;
+  color: rgba(30,42,56,0.82);
+  margin-bottom: 14px;
+}
+.legal-section p:last-child { margin-bottom: 0; }
+.legal-section ul, .legal-section ol {
+  padding-left: 24px;
+  margin-bottom: 14px;
+}
+.legal-section li {
+  font-family: var(--body);
+  font-size: 15px;
+  line-height: 1.70;
+  color: rgba(30,42,56,0.82);
+  margin-bottom: 8px;
+}
+.legal-section a {
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: opacity 180ms ease;
+}
+.legal-section a:hover { opacity: 0.70; }
+.legal-section strong {
+  font-weight: 600;
+  color: var(--carbon);
+}
+
+/* Caja de aviso */
+.legal-notice {
+  background: rgba(46,139,118,0.05);
+  border-left: 4px solid var(--teal);
+  border-radius: 0 6px 6px 0;
+  padding: 18px 22px;
+  margin: 24px 0;
+}
+.legal-notice p {
+  font-size: 14px;
+  color: rgba(30,42,56,0.80);
+  margin-bottom: 0;
+}
+.legal-notice strong { color: var(--teal); }
+
+/* Tabla de terceros */
+.legal-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 14px;
+  overflow-x: auto;
+  display: block;
+}
+.legal-table th {
+  font-family: var(--body);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(30,42,56,0.55);
+  background: var(--platinum);
+  padding: 10px 16px;
+  text-align: left;
+  white-space: nowrap;
+}
+.legal-table td {
+  font-family: var(--body);
+  font-size: 14px;
+  color: rgba(30,42,56,0.80);
+  padding: 11px 16px;
+  border-bottom: 1px solid rgba(30,42,56,0.07);
+  line-height: 1.5;
+  vertical-align: top;
+}
+.legal-table tr:last-child td { border-bottom: none; }
+.legal-table a { color: var(--teal); }
+
+/* Derechos — chips visuales */
+.rights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+.right-card {
+  background: var(--platinum);
+  border-radius: 8px;
+  padding: 16px 18px;
+  border-top: 3px solid var(--teal);
+}
+.right-card__title {
+  font-family: var(--body);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 6px;
+}
+.right-card p {
+  font-size: 13px !important;
+  color: rgba(30,42,56,0.72) !important;
+  margin-bottom: 0 !important;
+}
+
+/* Contact box */
+.legal-contact-box {
+  background: var(--carbon);
+  color: var(--white);
+  border-radius: 10px;
+  padding: 28px 32px;
+  margin-top: 24px;
+}
+.legal-contact-box p {
+  color: rgba(255,255,255,0.75) !important;
+  font-size: 14px !important;
+}
+.legal-contact-box a {
+  color: var(--gold) !important;
+}
+.legal-contact-box strong {
+  color: var(--white) !important;
+  font-size: 15px;
+}
+
+/* politica-diagnosticos: una sola columna, sin índice */
+.legal-layout--single { grid-template-columns: 1fr; max-width: 860px; gap: 0; }
+/* párrafo de entrada (fuera de .legal-section): misma separación que entre numerales */
+.legal-body > p { margin-bottom: 56px; padding-bottom: 56px; border-bottom: 1px solid rgba(30,42,56,0.08); }
+</style>
+
+<noscript>
+  <style>[data-reveal] { opacity: 1 !important; transform: none !important; }</style>
+</noscript>
+</head>
+<body class="v4 v5 v6 legal-page">
+
+<a href="#contenido" class="skip-link">Saltar al contenido</a>
+
+<nav class="nav">
+  <div class="nav__inner">
+    <a href="https://digitalchangeadvisors.com/" class="nav__logo" aria-label="Digital Change Advisors — Inicio">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -8 400 88" role="img" aria-hidden="true">
+        <line x1="3" y1="73" x2="73" y2="73" stroke="#e4e4e4" stroke-width="1"/>
+        <path d="M 8 68 C 22 14, 55 8, 68 8" fill="none" stroke="#2e8b76" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="8" cy="68" r="5" fill="#2e8b76"/>
+        <circle cx="68" cy="8" r="12" fill="#a48111"/>
+        <line x1="90" y1="14" x2="90" y2="64" stroke="#1e2a38" stroke-width="1" opacity="0.12"/>
+        <text x="106" y="55" font-family="'Marcellus', Georgia, serif" font-size="44" fill="#2e8b76" letter-spacing="-0.5">DCA</text>
+        <text x="109" y="70" font-family="'Montserrat', Helvetica, sans-serif" font-weight="600" font-size="10.5" fill="#1e2a38" opacity="0.80" letter-spacing="2.6">DIGITAL CHANGE ADVISORS</text>
+      </svg>
+    </a>
+    <ul class="nav__links">
+      <li><a href="https://digitalchangeadvisors.com/modelo-aria">Modelo ARIA</a></li>
+      <li><a href="https://digitalchangeadvisors.com/returnai">ReturnAI</a></li>
+      <li><a href="https://digitalchangeadvisors.com/red-aria">Red ARIA</a></li>
+      <li><a href="https://digitalchangeadvisors.com/autor/cesar-lozano/">El autor</a></li>
+      <li><a href="https://digitalchangeadvisors.com/nosotros">Nosotros</a></li>
+      <li><a href="https://digitalchangeadvisors.com/blog">Perspectivas</a></li>
+    </ul>
+    <div class="nav__cta">
+      <a href="https://digitalchangeadvisors.com/art/?utm_source=legal&utm_medium=website&utm_campaign=ai-return-test" class="btn btn--primary" target="_blank" rel="noopener">AI Return Test <span class="arrow">&rarr;</span></a>
+      <button class="nav__burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu-legal"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu-legal">
+  <a href="https://digitalchangeadvisors.com/modelo-aria">Modelo ARIA</a>
+  <a href="https://digitalchangeadvisors.com/returnai">ReturnAI</a>
+  <a href="https://digitalchangeadvisors.com/red-aria">Red ARIA</a>
+  <a href="https://digitalchangeadvisors.com/autor/cesar-lozano/">El autor</a>
+  <a href="https://digitalchangeadvisors.com/nosotros">Nosotros</a>
+  <a href="https://digitalchangeadvisors.com/blog">Perspectivas</a>
+  <a href="https://digitalchangeadvisors.com/art/?utm_source=legal&utm_medium=website&utm_campaign=ai-return-test" class="btn btn--primary btn--lg" target="_blank" rel="noopener">AI Return Test &rarr;</a>
+</div>
+
+<main id="contenido">
+  <header class="legal-hero">
+    <div class="legal-hero__inner">
+      <h1>DICO — Diseño Inverso de Conducta Objetivo y las cuatro barreras</h1>
+      <p class="legal-hero__meta">Versión pública 1.0 · 29 de diciembre de 2026 · Digital Change Advisors, LLC</p>
+    </div>
+  </header>
+  <div class="legal-layout legal-layout--single">
+    <article class="legal-body">
+      <p>Esta página es la descripción oficial y abierta del método DICO™ y de sus cuatro barreras. Lo que está aquí puede usarlo y adaptarlo cualquiera, con las condiciones del final.</p>
+      <section class="legal-section" id="s1">
+        <h2>Qué es DICO</h2>
+        <p>DICO es un método para que el uso de la IA en un equipo mueva un KPI. Diseña al revés: empieza por el KPI que se quiere mover, llega a la conducta que lo mueve y solo entonces decide qué hacer.</p>
+        <p>Es como planear una ruta desde el destino: primero se fija a dónde hay que llegar y después se elige el camino.</p>
+        <p>Lo conduce el líder del proceso, con su equipo y en su flujo de trabajo.</p>
+      </section>
+      <section class="legal-section" id="s2">
+        <h2>Los cuatro pasos</h2>
+        <table class="legal-table"><thead><tr><th>Paso</th><th>Qué resuelve</th><th>Qué se hace</th></tr></thead><tbody><tr><td>1. Define la Conducta Objetivo</td><td>El foco</td><td>Se nombra la conducta observable que mueve el KPI</td></tr><tr><td>2. Diagnostica las barreras</td><td>Qué la impide</td><td>Se pesan las cuatro barreras y se elige por cuál empezar</td></tr><tr><td>3. Experimenta en el flujo diario</td><td>Cómo crearla</td><td>Se prueba un cambio pequeño dentro del trabajo de todos los días</td></tr><tr><td>4. Actualiza la práctica con evidencia</td><td>Cómo medirla</td><td>Con los datos del experimento se decide qué escalar, qué ajustar y qué esperar</td></tr></tbody></table>
+      </section>
+      <section class="legal-section" id="s3">
+        <h2>La Conducta Objetivo</h2>
+        <p>La Conducta Objetivo responde una pregunta: ¿quién hace qué, cuándo y en qué momento del flujo diario?</p>
+        <p>Si otra persona no puede observarla y comprobarla, todavía no es una conducta: hay que hacerla más concreta.</p>
+        <p>Por ejemplo: «usar más la IA» no es una conducta. «Cada asesor revisa con la IA el historial del cliente antes de devolverle la llamada» sí lo es.</p>
+      </section>
+      <section class="legal-section" id="s4">
+        <h2>Las cuatro barreras</h2>
+        <p>Las cuatro barreras explican por qué la conducta no aparece.</p>
+        <table class="legal-table"><thead><tr><th>Barrera</th><th>Qué mira</th></tr></thead><tbody><tr><td>1. Creencias</td><td>Lo que las personas creen y temen perder</td></tr><tr><td>2. Capacidades del rol</td><td>Lo que el rol necesita poder hacer</td></tr><tr><td>3. El líder decide y conduce</td><td>Lo que el líder pide, revisa y decide</td></tr><tr><td>4. Cultura vigente</td><td>Lo que la organización premia y tolera</td></tr></tbody></table>
+        <p>Las cuatro pueden estar presentes. El trabajo es saber cuál pesa más.</p>
+        <p>La barrera 3 también se nombra «Lo que el líder decide y conduce». Es la misma.</p>
+      </section>
+      <section class="legal-section" id="s5">
+        <h2>Preguntas y señales de cada barrera</h2>
+        <table class="legal-table"><thead><tr><th>Barrera</th><th>Pregúntate</th><th>Señales</th></tr></thead><tbody><tr><td>1. Creencias</td><td>¿Qué creen que pasa con su criterio o su rol? ¿Qué temen perder y en qué confían?</td><td>Rechazo general a la IA por sus errores, sin casos concretos. Uso a escondidas, o rehacer a mano todo lo que entrega</td></tr><tr><td>2. Capacidades del rol</td><td>¿Saben qué encargarle a la IA y cómo verificarla? ¿Tienen acceso, datos y tiempo? ¿Es parte del proceso o es un paso extra?</td><td>Ganas de usarla, pero sin tiempo ni punto de partida. Resultados muy dispares entre personas con el mismo rol</td></tr><tr><td>3. El líder decide y conduce</td><td>¿Comunicó la conducta esperada, de quién y para cuándo? ¿La revisa en sus seguimientos? ¿Decide con evidencia qué escalar?</td><td>La iniciativa se percibe de Tecnología o de Cultura, no del líder del proceso. Se mide cuántos la usan, no qué cambió en el KPI</td></tr><tr><td>4. Cultura vigente</td><td>¿Se premian las horas visibles o el resultado? ¿Se tolera el error al experimentar? ¿Qué pasa con quien comparte su uso?</td><td>Nadie cuenta cómo la usa, aunque muchos lo hagan en el trabajo diario. El tiempo liberado se llena con más de lo mismo</td></tr></tbody></table>
+      </section>
+      <section class="legal-section" id="s6">
+        <h2>Cómo se leen</h2>
+        <ul><li>A cada barrera se le da un peso de 1 a 5, con lo que se observa en el trabajo.</li><li>Las señales son pistas, no pruebas.</li><li>La barrera de mayor peso es por dónde empezar. Es una hipótesis, no un veredicto.</li><li>Si hay empate, se empieza por la que más depende del líder.</li></ul>
+      </section>
+      <section class="legal-section" id="s7">
+        <h2>La licencia</h2>
+        <p>El método DICO y las cuatro barreras, tal como están descritos en esta página, tienen la licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0). Su texto oficial está en <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" rel="license" target="_blank">https://creativecommons.org/licenses/by-sa/4.0/deed.es</a></p>
+        <p>Puedes usarlos y adaptarlos, también en tu trabajo pagado, con tres condiciones:</p>
+        <ul><li>Das el crédito a Digital Change Advisors, LLC, con una de las líneas de «Cómo citar».</li><li>Enlazas la licencia y dices si cambiaste algo.</li><li>Lo que hagas a partir de ellos lo compartes con esta misma licencia.</li></ul>
+      </section>
+      <section class="legal-section" id="s8">
+        <h2>Cómo citar</h2>
+        <ul><li>El método: «DICO™ — Diseño Inverso de Conducta Objetivo. Desarrollado por Digital Change Advisors, LLC. Licenciado bajo Creative Commons BY-SA 4.0. www.digitalchangeadvisors.com»</li><li>Las barreras: «Las cuatro barreras de DICO™. Desarrollado por Digital Change Advisors, LLC. Licenciado bajo Creative Commons BY-SA 4.0. www.digitalchangeadvisors.com»</li></ul>
+      </section>
+      <section class="legal-section" id="s9">
+        <h2>Lo que esta licencia no cubre</h2>
+        <p>Lo abierto es lo que describe esta página. Todo lo demás es de Digital Change Advisors, LLC, con todos los derechos reservados:</p>
+        <ul><li>Las herramientas construidas sobre el método: lienzos, guías, plantillas, prompts, ejemplos y materiales. Entre ellas, el Lienzo de las cuatro barreras y el Kit de Herramientas ADN IA.</li><li>Las marcas DICO™, Digital Change Academy y Digital Change Advisors. Puedes nombrarlas para dar el crédito. No puedes usarlas como marca tuya.</li><li>El diseño de este sitio.</li></ul>
+        <p>Usar el método no te certifica, ni significa que Digital Change Advisors respalde tu trabajo.</p>
+      </section>
+      <section class="legal-section" id="pie">
+        <p>© 2026–2027 Digital Change Advisors, LLC. El texto de esta página tiene licencia CC BY-SA 4.0. Las marcas y el diseño, no.</p>
+      </section>
+    </article>
+  </div>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" data-screen-label="Footer">
+  <div class="wrap">
+    <div class="footer__grid footer__grid--blog">
+      <div class="footer__brand">
+        <a href="https://digitalchangeadvisors.com/" class="footer__logo--neg" aria-label="Digital Change Advisors — Inicio">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -8 400 88" role="img" aria-hidden="true">
+            <line x1="3" y1="73" x2="73" y2="73" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+            <path d="M 8 68 C 22 14, 55 8, 68 8" fill="none" stroke="#2e8b76" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="8" cy="68" r="5" fill="#2e8b76"/>
+            <circle cx="68" cy="8" r="12" fill="#a48111"/>
+            <line x1="90" y1="14" x2="90" y2="64" stroke="#ffffff" stroke-width="1" opacity="0.18"/>
+            <text x="106" y="55" font-family="'Marcellus', Georgia, serif" font-size="44" fill="#ffffff" letter-spacing="-0.5">DCA</text>
+            <text x="109" y="70" font-family="'Montserrat', Helvetica, sans-serif" font-weight="600" font-size="10.5" fill="#ffffff" opacity="0.80" letter-spacing="2.6">DIGITAL CHANGE ADVISORS</text>
+          </svg>
+        </a>
+        <p>De la inversi&oacute;n en IA al retorno documentado.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Soluciones</h4>
+        <ul>
+          <li><a href="https://digitalchangeadvisors.com/returnai">ReturnAI</a></li>
+          <li><a href="https://digitalchangeadvisors.com/modelo-aria">Modelo ARIA</a></li>
+          <li><a href="https://digitalchangeadvisors.com/art/?utm_source=legal&utm_medium=website&utm_campaign=ai-return-test" target="_blank" rel="noopener">AI Return Test</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Firma</h4>
+        <ul>
+          <li><a href="https://digitalchangeadvisors.com/nosotros">Nosotros</a></li>
+          <li><a href="https://www.digitalchangeacademy.org" target="_blank" rel="noopener">Academia</a></li>
+          <li><a href="https://digitalchangeadvisors.com/red-aria">Red ARIA</a></li>
+          <li><a href="https://digitalchangeadvisors.com/novela-returnai/">Libro ReturnAI</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Perspectivas</h4>
+        <ul>
+          <li><a href="https://digitalchangeadvisors.com/blog">Todas las perspectivas</a></li>
+          <li><a href="https://digitalchangeadvisors.com/blog#newsletter-pulse">AI Return Pulse</a></li>
+          <li><a href="https://www.skool.com/comunidad-lada-2386/" target="_blank" rel="noopener">Comunidad LARIA</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="mailto:ceo@digitalchangeadvisors.com">ceo@digitalchangeadvisors.com</a></li>
+          <li><a href="https://agenda.digitalchangeadvisors.com/retorno-ia" target="_blank" rel="noopener">Agendar sesi&oacute;n</a></li>
+          <li><a href="https://digitalchangeadvisors.com/contacto/">P&aacute;gina de contacto</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2026 Digital Change Advisors, LLC. Constituida en Wyoming, EE.UU.</span>
+      <div class="footer__legal">
+        <a href="https://digitalchangeadvisors.com/privacy-policy">Pol&iacute;tica de privacidad</a>
+        <a href="https://digitalchangeadvisors.com/terms-of-use">T&eacute;rminos de uso</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../app.js"></script>
+<script src="../enhance4.js"></script>
+</body>
+</html>
