@@ -317,6 +317,15 @@
   color: var(--white) !important;
   font-size: 15px;
 }
+/* Menú en páginas legales: el logo necesita ancho propio (styles.css no define .nav__logo svg) y el menú lleva fondo desde el inicio, porque la cabecera es oscura */
+.legal-page .nav__logo { display: inline-flex; align-items: center; }
+.legal-page .nav__logo svg { display: block; width: 154px; height: auto; }
+.legal-page .nav {
+  background: rgba(255,255,255,0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--platinum);
+}
 </style>
 
 <noscript>
